@@ -16,5 +16,4 @@ This repository includes an initial Python script `digicode.py`.
 ### Requirements
 
 - Install Pillow with `python -m pip install pillow`
-- Keep `digimoji.ttf` in the repository
-- The font file is sourced from https://fonts2u.com/digicode.font (Made with yourfonts.com. Copyright © 2009 Mooshimon, Bandai. All rights reserved.)
+- Keep `digimoji.ttf` (sourced from https://fonts2u.com/digicode.font) in the repository
