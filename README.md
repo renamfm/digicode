@@ -1,7 +1,5 @@
+# DIGICODE
 ![Digicode Title](digicode_title.png)
-
-# digicode
-Test multiple translation methods
 
 ## Getting Started
 
